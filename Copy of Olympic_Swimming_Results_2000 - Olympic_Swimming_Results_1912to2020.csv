@@ -1,0 +1,736 @@
+Location,Year,Distance (in meters),Stroke,Relay?,Gender,Team,Athlete,Results,Rank
+Tokyo,2020,100m,Backstroke,0,Women,AUS,Kaylee Mckeown,57.47,1
+Tokyo,2020,100m,Backstroke,0,Women,CAN,Kylie Masse,57.72,2
+Tokyo,2020,100m,Backstroke,0,Women,USA,Regan Smith,58.05,3
+Tokyo,2020,100m,Backstroke,0,Women,USA,Rhyan Elizabeth White,58.43,4
+Tokyo,2020,100m,Backstroke,0,Women,AUS,Emily Seebohm,58.45,4
+Tokyo,2020,100m,Backstroke,0,Women,GBR,Kathleen Dawson,58.7,4
+Tokyo,2020,100m,Backstroke,0,Women,NED,Kira Toussaint,59.11,4
+Tokyo,2020,100m,Backstroke,0,Women,ISR,Anastasya Gorbenko,59.53,4
+Tokyo,2020,100m,Breaststroke,0,Women,USA,Lydia Jacoby,1:04.95,1
+Tokyo,2020,100m,Breaststroke,0,Women,RSA,Tatjana Schoenmaker,1:05.22,2
+Tokyo,2020,100m,Breaststroke,0,Women,USA,Lilly King,1:05.54,3
+Tokyo,2020,100m,Breaststroke,0,Women,ROC,Evgeniia Chikunova,1:05.90,4
+Tokyo,2020,100m,Breaststroke,0,Women,ROC,Yuliya Efimova,1:06.02,4
+Tokyo,2020,100m,Breaststroke,0,Women,SWE,Sophie Hansson,1:06.07,4
+Tokyo,2020,100m,Breaststroke,0,Women,ITA,Martina Carraro,1:06.19,4
+Tokyo,2020,100m,Breaststroke,0,Women,IRL,Mona Mc Sharry,1:06.94,4
+Tokyo,2020,100m,Butterfly,0,Women,CAN,Margaret Mac Neil,55.59,1
+Tokyo,2020,100m,Butterfly,0,Women,CHN,Yufei Zhang,55.64,2
+Tokyo,2020,100m,Butterfly,0,Women,AUS,Emma Mckeon,55.72,3
+Tokyo,2020,100m,Butterfly,0,Women,USA,Torri Huske,55.73,4
+Tokyo,2020,100m,Butterfly,0,Women,SWE,Louise Hansson,56.22,4
+Tokyo,2020,100m,Butterfly,0,Women,FRA,Marie Wattel,56.27,4
+Tokyo,2020,100m,Butterfly,0,Women,SWE,Sarah Sjoestroem,56.91,4
+Tokyo,2020,100m,Butterfly,0,Women,BLR,Anastasiya Shkurdai,57.05,4
+Tokyo,2020,100m,Freestyle,0,Women,AUS,Emma Mckeon,51.96,1
+Tokyo,2020,100m,Freestyle,0,Women,HKG,Siobhan Bernadette Haughey,52.27,2
+Tokyo,2020,100m,Freestyle,0,Women,AUS,Cate Campbell,52.52,3
+Tokyo,2020,100m,Freestyle,0,Women,CAN,Penny Oleksiak,52.59,4
+Tokyo,2020,100m,Freestyle,0,Women,SWE,Sarah Sjoestroem,52.68,4
+Tokyo,2020,100m,Freestyle,0,Women,NED,Femke Heemskerk,52.79,4
+Tokyo,2020,100m,Freestyle,0,Women,GBR,Anna Hopkin,52.83,4
+Tokyo,2020,100m,Freestyle,0,Women,USA,Abbey Weitzeil,53.23,4
+Tokyo,2020,1500m,Freestyle,0,Women,USA,Katie Ledecky,15:37.34,1
+Tokyo,2020,1500m,Freestyle,0,Women,USA,Erica Sullivan,15:41.41,2
+Tokyo,2020,1500m,Freestyle,0,Women,GER,Sarah Kohler,15:42.91,3
+Tokyo,2020,1500m,Freestyle,0,Women,CHN,Jianjiahe Wang,15:46.37,4
+Tokyo,2020,1500m,Freestyle,0,Women,ITA,Simona Quadarella,15:53.97,4
+Tokyo,2020,1500m,Freestyle,0,Women,AUS,Kiah Melverton,16:00.36,4
+Tokyo,2020,1500m,Freestyle,0,Women,ROC,Anastasiia Kirpichnikova,16:00.38,4
+Tokyo,2020,1500m,Freestyle,0,Women,AUS,Maddy Gough,16:05.81,4
+Tokyo,2020,200m,Backstroke,0,Women,AUS,Kaylee Mckeown,2:04.68,1
+Tokyo,2020,200m,Backstroke,0,Women,CAN,Kylie Masse,2:05.42,2
+Tokyo,2020,200m,Backstroke,0,Women,AUS,Emily Seebohm,2:06.17,3
+Tokyo,2020,200m,Backstroke,0,Women,USA,Rhyan Elizabeth White,2:06.39,4
+Tokyo,2020,200m,Backstroke,0,Women,USA,Phoebe Bacon,2:06.40,4
+Tokyo,2020,200m,Backstroke,0,Women,CAN,Taylor Madison Ruck,2:08.24,4
+Tokyo,2020,200m,Backstroke,0,Women,CHN,Xuwei Peng,2:08.26,4
+Tokyo,2020,200m,Backstroke,0,Women,CHN,Yaxin Liu,2:08.48,4
+Tokyo,2020,200m,Breaststroke,0,Women,RSA,Tatjana Schoenmaker,2:18.95,1
+Tokyo,2020,200m,Breaststroke,0,Women,USA,Lilly King,2:19.92,2
+Tokyo,2020,200m,Breaststroke,0,Women,USA,Annie Lazor,2:20.84,3
+Tokyo,2020,200m,Breaststroke,0,Women,ROC,Evgeniia Chikunova,2:20.88,4
+Tokyo,2020,200m,Breaststroke,0,Women,RSA,Kaylene Corbett,2:22.06,4
+Tokyo,2020,200m,Breaststroke,0,Women,GBR,Molly Renshaw,2:22.65,4
+Tokyo,2020,200m,Breaststroke,0,Women,GBR,Abbie Wood,2:23.72,4
+Tokyo,2020,200m,Breaststroke,0,Women,BEL,Fanny Lecluyse,2:24.57,4
+Tokyo,2020,200m,Butterfly,0,Women,CHN,Yufei Zhang,2:03.86,1
+Tokyo,2020,200m,Butterfly,0,Women,USA,Regan Smith,2:05.30,2
+Tokyo,2020,200m,Butterfly,0,Women,USA,Hali Flickinger,2:05.65,3
+Tokyo,2020,200m,Butterfly,0,Women,HUN,Boglarka Kapas,2:06.53,4
+Tokyo,2020,200m,Butterfly,0,Women,ROC,Svetlana Chimrova,2:07.70,4
+Tokyo,2020,200m,Butterfly,0,Women,CHN,Liyan Yu,2:07.85,4
+Tokyo,2020,200m,Butterfly,0,Women,GBR,Alys Margaret Thomas,2:07.90,4
+Tokyo,2020,200m,Butterfly,0,Women,AUS,Brianna Throssell,2:09.48,4
+Tokyo,2020,200m,Freestyle,0,Women,AUS,Ariarne Titmus,1:53.50,1
+Tokyo,2020,200m,Freestyle,0,Women,HKG,Siobhan Bernadette Haughey,1:53.92,2
+Tokyo,2020,200m,Freestyle,0,Women,CAN,Penny Oleksiak,1:54.70,3
+Tokyo,2020,200m,Freestyle,0,Women,CHN,Junxuan Yang,1:55.01,4
+Tokyo,2020,200m,Freestyle,0,Women,USA,Katie Ledecky,1:55.21,4
+Tokyo,2020,200m,Freestyle,0,Women,CZE,Barbora Seemanova,1:55.45,4
+Tokyo,2020,200m,Freestyle,0,Women,ITA,Federica Pellegrini,1:55.91,4
+Tokyo,2020,200m,Freestyle,0,Women,AUS,Madison Wilson,1:56.39,4
+Tokyo,2020,200m,Individual medley,0,Women,JPN,Yui Ohashi,2:08.52,1
+Tokyo,2020,200m,Individual medley,0,Women,USA,Alex Walsh,2:08.65,2
+Tokyo,2020,200m,Individual medley,0,Women,USA,Kate Douglass,2:09.04,3
+Tokyo,2020,200m,Individual medley,0,Women,GBR,Abbie Wood,2:09.15,4
+Tokyo,2020,200m,Individual medley,0,Women,CHN,Yiting Yu,2:09.57,4
+Tokyo,2020,200m,Individual medley,0,Women,CAN,Sydney Pickrem,2:10.05,4
+Tokyo,2020,200m,Individual medley,0,Women,HUN,Katinka Hosszu,2:12.38,4
+Tokyo,2020,200m,Individual medley,0,Women,GBR,Alicia Wilson,2:12.86,4
+Tokyo,2020,400m,Freestyle,0,Women,AUS,Ariarne Titmus,3:56.69,1
+Tokyo,2020,400m,Freestyle,0,Women,USA,Katie Ledecky,3:57.36,2
+Tokyo,2020,400m,Freestyle,0,Women,CHN,Bingjie Li,4:01.08,3
+Tokyo,2020,400m,Freestyle,0,Women,CAN,Summer Mcintosh,4:02.42,4
+Tokyo,2020,400m,Freestyle,0,Women,CHN,Muhan Tang,4:04.10,4
+Tokyo,2020,400m,Freestyle,0,Women,GER,Isabel Gose,4:04.98,4
+Tokyo,2020,400m,Freestyle,0,Women,USA,Paige Madden,4:06.81,4
+Tokyo,2020,400m,Freestyle,0,Women,NZL,Erika Fairweather,4:08.01,4
+Tokyo,2020,400m,Freestyle,0,Women,AUS,Ariarne Titmus,3:56.69,1
+Tokyo,2020,400m,Freestyle,0,Women,USA,Katie Ledecky,3:57.36,2
+Tokyo,2020,400m,Freestyle,0,Women,CHN,Bingjie Li,4:01.08,3
+Tokyo,2020,400m,Freestyle,0,Women,CAN,Summer Mcintosh,4:02.42,4
+Tokyo,2020,400m,Freestyle,0,Women,CHN,Muhan Tang,4:04.10,4
+Tokyo,2020,400m,Freestyle,0,Women,GER,Isabel Gose,4:04.98,4
+Tokyo,2020,400m,Freestyle,0,Women,USA,Paige Madden,4:06.81,4
+Tokyo,2020,400m,Freestyle,0,Women,NZL,Erika Fairweather,4:08.01,4
+Tokyo,2020,50m,Freestyle,0,Women,AUS,Emma Mckeon,23.81,1
+Tokyo,2020,50m,Freestyle,0,Women,SWE,Sarah Sjoestroem,24.07,2
+Tokyo,2020,50m,Freestyle,0,Women,DEN,Pernille Blume,24.21,3
+Tokyo,2020,50m,Freestyle,0,Women,NED,Ranomi Kromowidjojo,24.3,4
+Tokyo,2020,50m,Freestyle,0,Women,POL,Katarzyna Wasick,24.32,4
+Tokyo,2020,50m,Freestyle,0,Women,CHN,Qingfeng Wu,24.32,4
+Tokyo,2020,50m,Freestyle,0,Women,AUS,Cate Campbell,24.36,4
+Tokyo,2020,50m,Freestyle,0,Women,USA,Abbey Weitzeil,24.41,4
+Tokyo,2020,800m,Freestyle,0,Women,USA,Katie Ledecky,8:12.57,1
+Tokyo,2020,800m,Freestyle,0,Women,AUS,Ariarne Titmus,8:13.83,2
+Tokyo,2020,800m,Freestyle,0,Women,ITA,Simona Quadarella,8:18.35,3
+Tokyo,2020,800m,Freestyle,0,Women,USA,Katie Grimes,8:19.38,4
+Tokyo,2020,800m,Freestyle,0,Women,CHN,Jianjiahe Wang,8:21.93,4
+Tokyo,2020,800m,Freestyle,0,Women,AUS,Kiah Melverton,8:22.25,4
+Tokyo,2020,800m,Freestyle,0,Women,GER,Sarah Kohler,8:24.56,4
+Tokyo,2020,800m,Freestyle,0,Women,ROC,Anastasiia Kirpichnikova,8:26.30,4
+Rio,2016,100m,Backstroke,0,Women,HUN,Katinka Hosszu,58.45,1
+Rio,2016,100m,Backstroke,0,Women,USA,Kathleen Baker,58.75,2
+Rio,2016,100m,Backstroke,0,Women,CAN,Kylie Masse,58.76,3
+Rio,2016,100m,Backstroke,0,Women,CHN,Yuanhui Fu,58.76,3
+Rio,2016,100m,Backstroke,0,Women,DEN,Mie Nielsen,58.8,4
+Rio,2016,100m,Backstroke,0,Women,USA,Olivia Smoliga,58.95,4
+Rio,2016,100m,Backstroke,0,Women,AUS,Emily Seebohm,59.19,4
+Rio,2016,100m,Backstroke,0,Women,AUS,Madison Wilson,59.23,4
+Rio,2016,100m,Breaststroke,0,Women,USA,Lilly King,0:01:05,1
+Rio,2016,100m,Breaststroke,0,Women,RUS,Yuliya Efimova,0:01:06,2
+Rio,2016,100m,Breaststroke,0,Women,USA,Katie Meili,0:01:06,3
+Rio,2016,100m,Breaststroke,0,Women,CHN,Jinglin Shi,0:01:06,4
+Rio,2016,100m,Breaststroke,0,Women,CAN,Rachel Nicol,0:01:07,4
+Rio,2016,100m,Breaststroke,0,Women,ISL,Hrafnhildur Luthersdottir,0:01:07,4
+Rio,2016,100m,Breaststroke,0,Women,LTU,Ruta Meilutyte,0:01:07,4
+Rio,2016,100m,Breaststroke,0,Women,JAM,Alia Atkinson,0:01:08,4
+Rio,2016,100m,Butterfly,0,Women,SWE,Sarah Sjostrom,55.48,2
+Rio,2016,100m,Butterfly,0,Women,CAN,Penny Oleksiak,56.46,3
+Rio,2016,100m,Butterfly,0,Women,USA,Dana Vollmer,56.63,4
+Rio,2016,100m,Butterfly,0,Women,CHN,Ying Lu,56.76,4
+Rio,2016,100m,Butterfly,0,Women,JPN,Rikako Ikee,56.86,4
+Rio,2016,100m,Butterfly,0,Women,AUS,Emma Mckeon,57.05,4
+Rio,2016,100m,Butterfly,0,Women,DEN,Jeanette Ottesen,57.17,4
+Rio,2016,100m,Butterfly,0,Women,USA,Kelsi Worrell,,5
+Rio,2016,100m,Freestyle,0,Women,USA,Simone Manuel,52.7,1
+Rio,2016,100m,Freestyle,0,Women,CAN,Penny Oleksiak,52.7,1
+Rio,2016,100m,Freestyle,0,Women,SWE,Sarah Sjostrom,52.99,3
+Rio,2016,100m,Freestyle,0,Women,AUS,Bronte Campbell,53.04,4
+Rio,2016,100m,Freestyle,0,Women,NED,Ranomi Kromowidjojo,53.08,4
+Rio,2016,100m,Freestyle,0,Women,AUS,Cate Campbell,53.24,4
+Rio,2016,100m,Freestyle,0,Women,USA,Abbey Weitzeil,53.3,4
+Rio,2016,100m,Freestyle,0,Women,DEN,Jeanette Ottesen,53.36,4
+Rio,2016,200m,Backstroke,0,Women,USA,Madeline Dirado,0:02:06,1
+Rio,2016,200m,Backstroke,0,Women,HUN,Katinka Hosszu,0:02:06,2
+Rio,2016,200m,Backstroke,0,Women,CAN,Hilary Caldwell,0:02:08,3
+Rio,2016,200m,Backstroke,0,Women,RUS,Daria Ustinova,0:02:08,4
+Rio,2016,200m,Backstroke,0,Women,AUS,Belinda Hocking,0:02:08,4
+Rio,2016,200m,Backstroke,0,Women,ZIM,Kirsty Leigh Coventry,0:02:09,4
+Rio,2016,200m,Backstroke,0,Women,CHN,Yaxin Liu,0:02:09,4
+Rio,2016,200m,Backstroke,0,Women,ISL,Eyglo Gustafsdottir,0:02:09,4
+Rio,2016,200m,Butterfly,0,Women,ESP,Mireia Belmonte,0:02:05,1
+Rio,2016,200m,Butterfly,0,Women,AUS,Madeline Groves,0:02:05,2
+Rio,2016,200m,Butterfly,0,Women,JPN,Natsumi Hoshi,0:02:05,3
+Rio,2016,200m,Butterfly,0,Women,USA,Cammile Adams,0:02:06,4
+Rio,2016,200m,Butterfly,0,Women,CHN,Yilin Zhou,0:02:07,4
+Rio,2016,200m,Butterfly,0,Women,CHN,Yufei Zhang,0:02:07,4
+Rio,2016,200m,Butterfly,0,Women,USA,Hali Flickinger,0:02:08,4
+Rio,2016,200m,Butterfly,0,Women,AUS,Brianna Throssell,0:02:08,4
+Rio,2016,200m,Freestyle,0,Women,USA,Katie Ledecky,0:01:54,1
+Rio,2016,200m,Freestyle,0,Women,SWE,Sarah Sjostrom,0:01:54,2
+Rio,2016,200m,Freestyle,0,Women,AUS,Emma Mckeon,0:01:55,3
+Rio,2016,200m,Freestyle,0,Women,ITA,Federica Pellegrini,0:01:55,4
+Rio,2016,200m,Freestyle,0,Women,CHN,Duo Shen,0:01:55,4
+Rio,2016,200m,Freestyle,0,Women,AUS,Bronte Barratt,0:01:55,4
+Rio,2016,200m,Freestyle,0,Women,SWE,Michelle Coleman,0:01:56,4
+Rio,2016,200m,Freestyle,0,Women,FRA,Charlotte Bonnet,0:01:56,4
+Rio,2016,200m,Individual medley,0,Women,HUN,Katinka Hosszu,0:02:07,1
+Rio,2016,200m,Individual medley,0,Women,GBR,Siobhan-Marie Oconnor,0:02:07,2
+Rio,2016,200m,Individual medley,0,Women,USA,Madeline Dirado,0:02:09,3
+Rio,2016,200m,Individual medley,0,Women,USA,Melanie Margalis,0:02:09,4
+Rio,2016,200m,Individual medley,0,Women,AUS,Alicia Coutts,0:02:11,4
+Rio,2016,200m,Individual medley,0,Women,CAN,Sydney Pickrem,0:02:11,4
+Rio,2016,200m,Individual medley,0,Women,RUS,Viktoriya Andreyeva,0:02:12,4
+Rio,2016,200m,Individual medley,0,Women,CHN,Shiwen Ye,0:02:14,4
+Rio,2016,400m,Freestyle,0,Women,USA,Katie Ledecky,0:03:56,1
+Rio,2016,400m,Freestyle,0,Women,GBR,Jazz Carlin,0:04:01,2
+Rio,2016,400m,Freestyle,0,Women,USA,Leah Smith,0:04:02,3
+Rio,2016,400m,Freestyle,0,Women,HUN,Boglarka Kapas,0:04:02,4
+Rio,2016,400m,Freestyle,0,Women,CAN,Brittany Maclean,0:04:05,4
+Rio,2016,400m,Freestyle,0,Women,AUS,Tamsin Cook,0:04:05,4
+Rio,2016,400m,Freestyle,0,Women,AUS,Jessica Ashwood,0:04:06,4
+Rio,2016,400m,Freestyle,0,Women,FRA,Coralie Balmy,0:04:07,4
+Rio,2016,400m,Individual medley,0,Women,HUN,Katinka Hosszu,0:04:26,1
+Rio,2016,400m,Individual medley,0,Women,USA,Madeline Dirado,0:04:31,2
+Rio,2016,400m,Individual medley,0,Women,ESP,Mireia Belmonte,0:04:32,3
+Rio,2016,400m,Individual medley,0,Women,GBR,Hannah Miley,0:04:33,4
+Rio,2016,400m,Individual medley,0,Women,CAN,Emily Overholt,0:04:35,4
+Rio,2016,400m,Individual medley,0,Women,USA,Elizabeth Beisel,0:04:35,4
+Rio,2016,400m,Individual medley,0,Women,GBR,Aimee Willmott,0:04:35,4
+Rio,2016,400m,Individual medley,0,Women,JPN,Sakiko Shimizu,0:04:38,4
+Rio,2016,4x100,Freestyle,1,Women,AUS,"Emma Mckeon, Madison Wilson, Bronte Campbell, Brittany Elmslie, Cate Campbell",0:03:31,1
+Rio,2016,4x100,Freestyle,1,Women,USA,"Simone Manuel, Lia Neal, Dana Vollmer, Allison Schmitt, Amanda Weir, Katie Ledecky, Abbey Weitzeil",0:03:32,2
+Rio,2016,4x100,Freestyle,1,Women,CAN,"Chantal Van Landeghem, Penny Oleksiak, Sandrine Mainville, Taylor Madison Ruck, Michelle Williams",0:03:33,3
+Rio,2016,4x100,Freestyle,1,Women,NZ,"Maud Van Der Meer, Ranomi Kromowidjojo, Marrit Steenbergen, Inge Dekker, Femke Heemskerk",0:03:34,4
+Rio,2016,4x100,Freestyle,1,Women,SWE,"Sarah Sjostrom, Michelle Coleman, Louise Hansson, Ida Lindborg, Ida Marko-Varga",0:03:36,4
+Rio,2016,4x100,Freestyle,1,Women,NL,"Erika Ferraioli, Aglaia Pezzato, Federica Pellegrini, Silvia Di Pietro",0:03:37,4
+Rio,2016,4x100,Freestyle,1,Women,FRA,"Mathilde Cini, Beryl Gastaldello, Anna Santamans, Charlotte Bonnet",0:03:37,4
+Rio,2016,4x100,Freestyle,1,Women,JPN,"Yayoi Matsumoto, Rikako Ikee, Miki Uchida, Misaki Yamaguchi",0:03:38,4
+Rio,2016,4x100,Medley,1,Women,USA,"Kathleen Baker, Lilly King, Kelsi Worrell, Katie Meili, Dana Vollmer, Olivia Smoliga, Simone Manuel, Abbey Weitzeil",0:03:53,1
+Rio,2016,4x100,Medley,1,Women,AUS,"Madison Wilson, Emily Seebohm, Taylor Mckeown, Emma Mckeon, Brittany Elmslie, Madeline Groves, Cate Campbell",0:03:55,2
+Rio,2016,4x100,Medley,1,Women,ITA,"Ilaria Bianchi, Carlotta Zofkova, Federica Pellegrini, Arianna Castiglioni",0:04:00,4
+Rio,2016,4x200,Freestyle,1,Women,USA,"Katie Ledecky, Allison Schmitt, Madeline Dirado, Leah Smith, Missy Franklin, Melanie Margalis, Cierra Runge",0:07:43,1
+Rio,2016,4x200,Freestyle,1,Women,AUS,"Jessica Ashwood, Bronte Barratt, Emma Mckeon, Tamsin Cook, Leah Neale",0:07:45,2
+Rio,2016,4x200,Freestyle,1,Women,CAN,"Emily Overholt, Taylor Madison Ruck, Penny Oleksiak, Brittany Maclean, Katerine Savard, Kennedy Goss",0:07:45,3
+Rio,2016,4x200,Freestyle,1,Women,CHN,"Yuhan Zhang, Jie Dong, Duo Shen, Yanhan Ai, Shijia Wang",0:07:48,4
+Rio,2016,4x200,Freestyle,1,Women,SWE,"Michelle Coleman, Louise Hansson, Ida Marko-Varga, Sarah Sjostrom",0:07:50,4
+Rio,2016,4x200,Freestyle,1,Women,HUN,"Zsuzsanna Jakabos, Evelin Verraszto, Ajna Kesely, Boglarka Kapas, Katinka Hosszu",0:07:51,4
+Rio,2016,4x200,Freestyle,1,Women,RUS,"Arina Openysheva, Daria Ustinova, Veronika Popova",0:07:53,4
+Rio,2016,4x200,Freestyle,1,Women,JPN,"Rikako Ikee, Chihiro Igarashi, Sachi Mochida, Tomomi Aoki",0:07:57,4
+Rio,2016,50m,Freestyle,0,Women,DEN,Pernille Blume,24.07,1
+Rio,2016,50m,Freestyle,0,Women,USA,Simone Manuel,24.09,2
+Rio,2016,50m,Freestyle,0,Women,BLR,Aliaksandra Herasimenia,24.11,3
+Rio,2016,50m,Freestyle,0,Women,GBR,Francesca Halsall,24.13,4
+Rio,2016,50m,Freestyle,0,Women,AUS,Cate Campbell,24.15,4
+Rio,2016,50m,Freestyle,0,Women,NED,Ranomi Kromowidjojo,24.19,4
+Rio,2016,50m,Freestyle,0,Women,AUS,Bronte Campbell,24.42,4
+Rio,2016,50m,Freestyle,0,Women,BRA,Etiene Medeiros,24.69,4
+Rio,2016,800m,Freestyle,0,Women,USA,Katie Ledecky,0:08:05,1
+Rio,2016,800m,Freestyle,0,Women,GBR,Jazz Carlin,0:08:16,2
+Rio,2016,800m,Freestyle,0,Women,HUN,Boglarka Kapas,0:08:16,3
+Rio,2016,800m,Freestyle,0,Women,ESP,Mireia Belmonte,0:08:19,4
+Rio,2016,800m,Freestyle,0,Women,AUS,Jessica Ashwood,0:08:20,4
+Rio,2016,800m,Freestyle,0,Women,USA,Leah Smith,0:08:21,4
+Rio,2016,800m,Freestyle,0,Women,DEN,Lotte Friis,0:08:25,4
+Rio,2016,800m,Freestyle,0,Women,GER,Sarah Kohler,0:08:28,4
+London,2012,100m,Backstroke,0,Women,USA,Missy Franklin,58.33,2
+London,2012,100m,Backstroke,0,Women,AUS,Emily Seebohm,58.68,3
+London,2012,100m,Backstroke,0,Women,JPN,Aya Terakawa,58.83,4
+London,2012,100m,Backstroke,0,Women,RUS,Anastasia Zueva,59,4
+London,2012,100m,Backstroke,0,Women,GBR,Gemma Spofforth,59.2,4
+London,2012,100m,Backstroke,0,Women,CHN,Jing Zhao,59.23,4
+London,2012,100m,Backstroke,0,Women,AUS,Belinda Hocking,59.29,4
+London,2012,100m,Backstroke,0,Women,CHN,Yuanhui Fu,0:01:01,1
+London,2012,100m,Breaststroke,0,Women,LTU,Ruta Meilutyte,0:01:05,1
+London,2012,100m,Breaststroke,0,Women,USA,Rebecca Soni,0:01:06,2
+London,2012,100m,Breaststroke,0,Women,JPN,Satomi Suzuki,0:01:06,3
+London,2012,100m,Breaststroke,0,Women,JAM,Alia Atkinson,0:01:07,4
+London,2012,100m,Breaststroke,0,Women,AUS,Leisel Jones,0:01:07,4
+London,2012,100m,Breaststroke,0,Women,USA,Breeja Larson,0:01:07,4
+London,2012,100m,Breaststroke,0,Women,RUS,Yuliya Efimova,0:01:07,4
+London,2012,100m,Breaststroke,0,Women,DEN,Rikke Moller Pedersen,0:01:08,4
+London,2012,100m,Butterfly,0,Women,USA,Dana Vollmer,55.98,1
+London,2012,100m,Butterfly,0,Women,CHN,Ying Lu,56.87,2
+London,2012,100m,Butterfly,0,Women,AUS,Alicia Coutts,56.94,3
+London,2012,100m,Butterfly,0,Women,SWE,Sarah Sjostrom,57.17,4
+London,2012,100m,Butterfly,0,Women,ITA,Ilaria Bianchi,57.27,4
+London,2012,100m,Butterfly,0,Women,DEN,Jeanette Ottesen,57.35,4
+London,2012,100m,Butterfly,0,Women,USA,Claire Donahue,57.48,4
+London,2012,100m,Butterfly,0,Women,GBR,Ellen Gandy,57.76,4
+London,2012,100m,Freestyle,0,Women,NED,Ranomi Kromowidjojo,53,1
+London,2012,100m,Freestyle,0,Women,BLR,Aliaksandra Herasimenia,53.38,2
+London,2012,100m,Freestyle,0,Women,CHN,Yi Tang,53.44,3
+London,2012,100m,Freestyle,0,Women,AUS,Melanie Schlanger,53.47,4
+London,2012,100m,Freestyle,0,Women,USA,Missy Franklin,53.64,4
+London,2012,100m,Freestyle,0,Women,GBR,Francesca Halsall,53.66,4
+London,2012,100m,Freestyle,0,Women,DEN,Jeanette Ottesen,53.75,4
+London,2012,100m,Freestyle,0,Women,USA,Jessica Hardy,54.02,4
+London,2012,200m,Backstroke,0,Women,USA,Missy Franklin,0:02:04,1
+London,2012,200m,Backstroke,0,Women,RUS,Anastasia Zueva,0:02:06,2
+London,2012,200m,Backstroke,0,Women,USA,Elizabeth Beisel,0:02:07,3
+London,2012,200m,Backstroke,0,Women,GBR,Elizabeth Simmonds,0:02:07,4
+London,2012,200m,Backstroke,0,Women,AUS,Meagen Nay,0:02:07,4
+London,2012,200m,Backstroke,0,Women,ZIM,Kirsty Leigh Coventry,0:02:08,4
+London,2012,200m,Backstroke,0,Women,FRA,Alexianne Castel,0:02:08,4
+London,2012,200m,Backstroke,0,Women,CAN,Sinead Russell,0:02:10,4
+London,2012,200m,Breaststroke,0,Women,USA,Rebecca Soni,0:02:20,1
+London,2012,200m,Breaststroke,0,Women,JPN,Satomi Suzuki,0:02:21,2
+London,2012,200m,Breaststroke,0,Women,RUS,Yuliya Efimova,0:02:21,3
+London,2012,200m,Breaststroke,0,Women,DEN,Rikke Moller Pedersen,0:02:22,4
+London,2012,200m,Breaststroke,0,Women,CAN,Martha Mccabe,0:02:23,4
+London,2012,200m,Breaststroke,0,Women,USA,Micah Lawrence,0:02:23,4
+London,2012,200m,Breaststroke,0,Women,RSA,Suzaan Van Biljon,0:02:24,4
+London,2012,200m,Breaststroke,0,Women,AUS,Sally Foster,0:02:26,4
+London,2012,200m,Butterfly,0,Women,CHN,Liuyang Jiao,0:02:04,1
+London,2012,200m,Butterfly,0,Women,ESP,Mireia Belmonte,0:02:05,2
+London,2012,200m,Butterfly,0,Women,JPN,Natsumi Hoshi,0:02:05,3
+London,2012,200m,Butterfly,0,Women,USA,Kathleen Hersey,0:02:06,4
+London,2012,200m,Butterfly,0,Women,USA,Cammile Adams,0:02:07,4
+London,2012,200m,Butterfly,0,Women,GBR,Jemma Lowe,0:02:07,4
+London,2012,200m,Butterfly,0,Women,HUN,Zsuzsanna Jakabos,0:02:07,4
+London,2012,200m,Butterfly,0,Women,CHN,Zige Liu,0:02:08,4
+London,2012,200m,Freestyle,0,Women,USA,Allison Schmitt,0:01:54,1
+London,2012,200m,Freestyle,0,Women,FRA,Camille Muffat,0:01:56,2
+London,2012,200m,Freestyle,0,Women,AUS,Bronte Barratt,0:01:56,3
+London,2012,200m,Freestyle,0,Women,USA,Missy Franklin,0:01:56,4
+London,2012,200m,Freestyle,0,Women,ITA,Federica Pellegrini,0:01:57,4
+London,2012,200m,Freestyle,0,Women,RUS,Veronika Popova,0:01:57,4
+London,2012,200m,Freestyle,0,Women,GBR,Caitlin Mcclatchey,0:01:58,4
+London,2012,200m,Freestyle,0,Women,AUS,Kylie Palmer,0:01:58,4
+London,2012,200m,Individual medley,0,Women,CHN,Shiwen Ye,0:02:08,1
+London,2012,200m,Individual medley,0,Women,AUS,Alicia Coutts,0:02:08,2
+London,2012,200m,Individual medley,0,Women,USA,Caitlin Leverenz,0:02:09,3
+London,2012,200m,Individual medley,0,Women,AUS,Stephanie Rice,0:02:10,4
+London,2012,200m,Individual medley,0,Women,USA,Ariana Kukors,0:02:10,4
+London,2012,200m,Individual medley,0,Women,ZIM,Kirsty Leigh Coventry,0:02:11,4
+London,2012,200m,Individual medley,0,Women,GBR,Hannah Miley,0:02:11,4
+London,2012,200m,Individual medley,0,Women,HUN,Katinka Hosszu,0:02:14,4
+London,2012,400m,Freestyle,0,Women,FRA,Camille Muffat,0:04:01,1
+London,2012,400m,Freestyle,0,Women,USA,Allison Schmitt,0:04:02,2
+London,2012,400m,Freestyle,0,Women,GBR,Rebecca Adlington,0:04:03,3
+London,2012,400m,Freestyle,0,Women,DEN,Lotte Friis,0:04:04,4
+London,2012,400m,Freestyle,0,Women,ITA,Federica Pellegrini,0:04:05,4
+London,2012,400m,Freestyle,0,Women,FRA,Coralie Balmy,0:04:06,4
+London,2012,400m,Freestyle,0,Women,CAN,Brittany Maclean,0:04:06,4
+London,2012,400m,Freestyle,0,Women,NZL,Lauren Boyle,0:04:06,4
+London,2012,400m,Individual medley,0,Women,CHN,Shiwen Ye,0:04:28,1
+London,2012,400m,Individual medley,0,Women,USA,Elizabeth Beisel,0:04:31,2
+London,2012,400m,Individual medley,0,Women,CHN,Xuanxu Li,0:04:33,3
+London,2012,400m,Individual medley,0,Women,HUN,Katinka Hosszu,0:04:33,4
+London,2012,400m,Individual medley,0,Women,GBR,Hannah Miley,0:04:34,4
+London,2012,400m,Individual medley,0,Women,AUS,Stephanie Rice,0:04:35,4
+London,2012,400m,Individual medley,0,Women,USA,Caitlin Leverenz,0:04:35,4
+London,2012,400m,Individual medley,0,Women,ESP,Mireia Belmonte,0:04:36,4
+London,2012,4x100,Freestyle,1,Women,AUS,"Libby Trickett, Brittany Elmslie, Yolane Kukla, Melanie Schlanger, Emily Seebohm, Alicia Coutts, Cate Campbell",0:03:33,2
+London,2012,4x100,Freestyle,1,Women,NLD,"Ranomi Kromowidjojo, Hinkelien Schreuder, Inge Dekker, Marleen Veldhuis, Femke Heemskerk",0:03:34,3
+London,2012,4x100,Freestyle,1,Women,USA,"Jessica Hardy, Lia Neal, Amanda Weir, Allison Schmitt, Natalie Coughlin, Missy Franklin",0:03:34,4
+London,2012,4x100,Freestyle,1,Women,CHN,"Yi Tang, Jiaying Pang, Yuhan Qiu, Haibing Wang, Shijia Wang",0:03:37,4
+London,2012,4x100,Freestyle,1,Women,GBR,"Jess Lloyd, Rebecca Turner, Amy Smith, Caitlin Mcclatchey, Francesca Halsall",0:03:37,4
+London,2012,4x100,Freestyle,1,Women,DEN,"Lotte Friis, Mie Nielsen, Jeanette Ottesen, Pernille Blume",0:03:37,4
+London,2012,4x100,Freestyle,1,Women,JPN,"Hanae Ito, Haruka Ueda, Miki Uchida, Yayoi Matsumoto",0:03:38,4
+London,2012,4x100,Freestyle,1,Women,SWE,"Michelle Coleman, Gabriella Fagundez, Sarah Sjostrom, Ida Marko-Varga",,5
+London,2012,4x100,Medley,1,Women,USA,"Jessica Hardy, Allison Schmitt, Rebecca Soni, Dana Vollmer, Breeja Larson, Claire Donahue, Rachel Bootsma, Missy Franklin",0:03:52,1
+London,2012,4x100,Medley,1,Women,AUS,"Brittany Elmslie, Alicia Coutts, Melanie Schlanger, Leisel Jones, Emily Seebohm",0:03:54,2
+London,2012,4x100,Medley,1,Women,JPN,"Aya Terakawa, Yuka Kato, Haruka Ueda, Satomi Suzuki",0:03:56,3
+London,2012,4x100,Medley,1,Women,RUS,"Yuliya Efimova, Irina Bespalova, Anastasia Zueva, Maria Gromova, Veronika Popova",0:03:56,4
+London,2012,4x100,Medley,1,Women,CHN,"Liuyang Jiao, Yi Tang, Liping Ji, Chang Gao, Ying Lu, Ye Sun, Jing Zhao",0:03:56,4
+London,2012,4x100,Medley,1,Women,NLD,"Femke Heemskerk, Sharon Van Rouwendaal, Inge Dekker, Moniek Nijhuis, Ranomi Kromowidjojo",0:03:57,4
+London,2012,4x100,Medley,1,Women,DEN,"Pernille Blume, Mie Nielsen, Jeanette Ottesen, Rikke Moller Pedersen",0:03:58,4
+London,2012,4x100,Medley,1,Women,GBR,"Gemma Spofforth, Francesca Halsall, Ellen Gandy, Amy Smith, Jemma Lowe, Siobhan-Marie Oconnor",0:03:59,4
+London,2012,4x200,Freestyle,1,Women,USA,"Allison Schmitt, Alyssa Anderson, Missy Franklin, Lauren Perdue, Shannon Vreeland, Dana Vollmer",0:07:43,1
+London,2012,4x200,Freestyle,1,Women,AUS,"Jade Neilsen, Melanie Schlanger, Brittany Elmslie, Angie Bainbridge, Blair Evans, Kylie Palmer, Alicia Coutts, Bronte Barratt",0:07:44,2
+London,2012,4x200,Freestyle,1,Women,FRA,"Mylene Lazare, Ophelie-Cyrielle Etienne, Coralie Balmy, Camille Muffat, Charlotte Bonnet, Margaux Farrell",0:07:47,3
+London,2012,4x200,Freestyle,1,Women,CAN,"Amanda Reason, Barbara Jardin, Brittany Maclean, Samantha Cheverton",0:07:51,4
+London,2012,4x200,Freestyle,1,Women,GBR,"Ellie Faulkner, Caitlin Mcclatchey, Joanne Jackson, Rebecca Turner, Hannah Miley",0:07:52,4
+London,2012,4x200,Freestyle,1,Women,CHN,"Qianwei Zhu, Yi Tang, Qian Chen, Jing Liu, Jiaying Pang, Shijia Wang, Shiwen Ye",0:07:53,4
+London,2012,4x200,Freestyle,1,Women,ITA,"Alice Mizzau, Federica Pellegrini, Diletta Carli, Alice Nesti",0:07:56,4
+London,2012,4x200,Freestyle,1,Women,JPN,"Aya Takano, Haruka Ueda, Hanae Ito, Yayoi Matsumoto",0:07:57,4
+London,2012,50m,Freestyle,0,Women,NED,Ranomi Kromowidjojo,24.05,1
+London,2012,50m,Freestyle,0,Women,BLR,Aliaksandra Herasimenia,24.28,2
+London,2012,50m,Freestyle,0,Women,NED,Marleen Veldhuis,24.39,3
+London,2012,50m,Freestyle,0,Women,GER,Britta Steffen,24.46,4
+London,2012,50m,Freestyle,0,Women,GBR,Francesca Halsall,24.47,4
+London,2012,50m,Freestyle,0,Women,SWE,Therese Alshammar,24.61,4
+London,2012,50m,Freestyle,0,Women,USA,Jessica Hardy,24.62,4
+London,2012,50m,Freestyle,0,Women,BAH,Arianna Vanderpool-Wallace,24.69,4
+London,2012,800m,Freestyle,0,Women,USA,Katie Ledecky,0:08:15,1
+London,2012,800m,Freestyle,0,Women,ESP,Mireia Belmonte,0:08:19,2
+London,2012,800m,Freestyle,0,Women,GBR,Rebecca Adlington,0:08:20,3
+London,2012,800m,Freestyle,0,Women,NZL,Lauren Boyle,0:08:23,4
+London,2012,800m,Freestyle,0,Women,DEN,Lotte Friis,0:08:24,4
+London,2012,800m,Freestyle,0,Women,HUN,Boglarka Kapas,0:08:24,4
+London,2012,800m,Freestyle,0,Women,FRA,Coralie Balmy,0:08:29,4
+London,2012,800m,Freestyle,0,Women,VEN,Andreina Pinto,0:08:29,4
+Beijing,2008,100m,Backstroke,0,Women,USA,Natalie Coughlin,58.96,3
+Beijing,2008,100m,Backstroke,0,Women,ZIM,Kirsty Leigh Coventry,59.19,4
+Beijing,2008,100m,Backstroke,0,Women,USA,Margaret Hoelzer,59.34,4
+Beijing,2008,100m,Backstroke,0,Women,GBR,Gemma Spofforth,59.38,4
+Beijing,2008,100m,Backstroke,0,Women,RUS,Anastasia Zueva,59.4,4
+Beijing,2008,100m,Backstroke,0,Women,JPN,Reiko Nakamura,59.72,4
+Beijing,2008,100m,Backstroke,0,Women,FRA,Laure Manaudou,0:01:00,1
+Beijing,2008,100m,Backstroke,0,Women,JPN,Hanae Ito,0:01:00,2
+Beijing,2008,100m,Breaststroke,0,Women,AUS,Leisel Jones,0:01:05,1
+Beijing,2008,100m,Breaststroke,0,Women,USA,Rebecca Soni,0:01:07,2
+Beijing,2008,100m,Breaststroke,0,Women,AUT,Mirna Jukic,0:01:07,3
+Beijing,2008,100m,Breaststroke,0,Women,RUS,Yuliya Efimova,0:01:07,4
+Beijing,2008,100m,Breaststroke,0,Women,USA,Megan Quann,0:01:08,4
+Beijing,2008,100m,Breaststroke,0,Women,AUS,Tarnee White,0:01:08,4
+Beijing,2008,100m,Breaststroke,0,Women,CHN,Ye Sun,0:01:08,4
+Beijing,2008,100m,Breaststroke,0,Women,JPN,Asami Kitagawa,0:01:08,4
+Beijing,2008,100m,Butterfly,0,Women,AUS,Libby Trickett,56.73,1
+Beijing,2008,100m,Butterfly,0,Women,USA,Christine Magnuson,57.1,2
+Beijing,2008,100m,Butterfly,0,Women,AUS,Jessicah Schipper,57.25,3
+Beijing,2008,100m,Butterfly,0,Women,CHN,Yafei Zhou,57.84,4
+Beijing,2008,100m,Butterfly,0,Women,SGP,Li Tao,57.99,4
+Beijing,2008,100m,Butterfly,0,Women,GBR,Jemma Lowe,58.06,4
+Beijing,2008,100m,Butterfly,0,Women,BRA,Gabriella Silva,58.1,4
+Beijing,2008,100m,Butterfly,0,Women,NED,Inge Dekker,58.54,4
+Beijing,2008,100m,Freestyle,0,Women,GER,Britta Steffen,53.12,1
+Beijing,2008,100m,Freestyle,0,Women,AUS,Libby Trickett,53.16,2
+Beijing,2008,100m,Freestyle,0,Women,USA,Natalie Coughlin,53.39,3
+Beijing,2008,100m,Freestyle,0,Women,FIN,Hanna-Maria Seppala,53.97,4
+Beijing,2008,100m,Freestyle,0,Women,DEN,Jeanette Ottesen,54.06,4
+Beijing,2008,100m,Freestyle,0,Women,CHN,Yingwen Zhu,54.21,4
+Beijing,2008,100m,Freestyle,0,Women,NED,Marleen Veldhuis,54.21,4
+Beijing,2008,100m,Freestyle,0,Women,GBR,Francesca Halsall,54.29,4
+Beijing,2008,200m,Backstroke,0,Women,ZIM,Kirsty Leigh Coventry,0:02:05,1
+Beijing,2008,200m,Backstroke,0,Women,USA,Margaret Hoelzer,0:02:06,2
+Beijing,2008,200m,Backstroke,0,Women,JPN,Reiko Nakamura,0:02:07,3
+Beijing,2008,200m,Backstroke,0,Women,RUS,Anastasia Zueva,0:02:08,4
+Beijing,2008,200m,Backstroke,0,Women,USA,Elizabeth Beisel,0:02:08,4
+Beijing,2008,200m,Backstroke,0,Women,GBR,Elizabeth Simmonds,0:02:09,4
+Beijing,2008,200m,Backstroke,0,Women,AUS,Meagen Nay,0:02:09,4
+Beijing,2008,200m,Backstroke,0,Women,AUS,Belinda Hocking,0:02:10,4
+Beijing,2008,200m,Breaststroke,0,Women,USA,Rebecca Soni,0:02:20,1
+Beijing,2008,200m,Breaststroke,0,Women,AUS,Leisel Jones,0:02:22,2
+Beijing,2008,200m,Breaststroke,0,Women,NOR,Sara Nordenstam,0:02:23,3
+Beijing,2008,200m,Breaststroke,0,Women,AUT,Mirna Jukic,0:02:23,4
+Beijing,2008,200m,Breaststroke,0,Women,RUS,Yuliya Efimova,0:02:24,4
+Beijing,2008,200m,Breaststroke,0,Women,CAN,Annamay Pierse,0:02:24,4
+Beijing,2008,200m,Breaststroke,0,Women,JPN,Rie Kaneto,0:02:25,4
+Beijing,2008,200m,Breaststroke,0,Women,JPN,Megumi Taneda,0:02:25,4
+Beijing,2008,200m,Butterfly,0,Women,CHN,Zige Liu,0:02:04,1
+Beijing,2008,200m,Butterfly,0,Women,CHN,Liuyang Jiao,0:02:05,2
+Beijing,2008,200m,Butterfly,0,Women,AUS,Jessicah Schipper,0:02:06,3
+Beijing,2008,200m,Butterfly,0,Women,POL,Otylia Jedrzejczak,0:02:07,4
+Beijing,2008,200m,Butterfly,0,Women,JPN,Yuko Nakanishi,0:02:07,4
+Beijing,2008,200m,Butterfly,0,Women,FRA,Aurore Mongel,0:02:07,4
+Beijing,2008,200m,Butterfly,0,Women,USA,Elaine Breeden,0:02:08,4
+Beijing,2008,200m,Butterfly,0,Women,USA,Kathleen Hersey,0:02:08,4
+Beijing,2008,200m,Freestyle,0,Women,ITA,Federica Pellegrini,0:01:55,1
+Beijing,2008,200m,Freestyle,0,Women,SLO,Sara Isakovic,0:01:55,2
+Beijing,2008,200m,Freestyle,0,Women,CHN,Jiaying Pang,0:01:55,3
+Beijing,2008,200m,Freestyle,0,Women,USA,Katie Hoff,0:01:56,4
+Beijing,2008,200m,Freestyle,0,Women,ROU,Camelia Alina Potec,0:01:57,4
+Beijing,2008,200m,Freestyle,0,Women,GBR,Caitlin Mcclatchey,0:01:58,4
+Beijing,2008,200m,Freestyle,0,Women,AUS,Bronte Barratt,0:01:58,4
+Beijing,2008,200m,Freestyle,0,Women,FRA,Ophelie-Cyrielle Etienne,0:01:58,4
+Beijing,2008,200m,Individual medley,0,Women,AUS,Stephanie Rice,0:02:08,1
+Beijing,2008,200m,Individual medley,0,Women,ZIM,Kirsty Leigh Coventry,0:02:09,2
+Beijing,2008,200m,Individual medley,0,Women,USA,Natalie Coughlin,0:02:10,3
+Beijing,2008,200m,Individual medley,0,Women,USA,Katie Hoff,0:02:11,4
+Beijing,2008,200m,Individual medley,0,Women,AUS,Alicia Coutts,0:02:11,4
+Beijing,2008,200m,Individual medley,0,Women,JPN,Asami Kitagawa,0:02:12,4
+Beijing,2008,200m,Individual medley,0,Women,CAN,Julia Wilkinson,0:02:12,4
+Beijing,2008,200m,Individual medley,0,Women,POL,Katarzyna Baranowska,0:02:13,4
+Beijing,2008,400m,Freestyle,0,Women,GBR,Rebecca Adlington,0:04:03,1
+Beijing,2008,400m,Freestyle,0,Women,USA,Katie Hoff,0:04:03,2
+Beijing,2008,400m,Freestyle,0,Women,GBR,Joanne Jackson,0:04:04,3
+Beijing,2008,400m,Freestyle,0,Women,FRA,Coralie Balmy,0:04:04,4
+Beijing,2008,400m,Freestyle,0,Women,ITA,Federica Pellegrini,0:04:05,4
+Beijing,2008,400m,Freestyle,0,Women,ROU,Camelia Alina Potec,0:04:05,4
+Beijing,2008,400m,Freestyle,0,Women,AUS,Bronte Barratt,0:04:05,4
+Beijing,2008,400m,Freestyle,0,Women,FRA,Laure Manaudou,0:04:11,4
+Beijing,2008,400m,Individual medley,0,Women,AUS,Stephanie Rice,0:04:29,1
+Beijing,2008,400m,Individual medley,0,Women,ZIM,Kirsty Leigh Coventry,0:04:30,2
+Beijing,2008,400m,Individual medley,0,Women,USA,Katie Hoff,0:04:32,3
+Beijing,2008,400m,Individual medley,0,Women,USA,Elizabeth Beisel,0:04:34,4
+Beijing,2008,400m,Individual medley,0,Women,ITA,Alessia Filippi,0:04:34,4
+Beijing,2008,400m,Individual medley,0,Women,GBR,Hannah Miley,0:04:39,4
+Beijing,2008,400m,Individual medley,0,Women,RUS,Yana Martynova,0:04:40,4
+Beijing,2008,400m,Individual medley,0,Women,CHN,Xuanxu Li,0:04:42,4
+Beijing,2008,4x100,Freestyle,1,Women,NLD,"Ranomi Kromowidjojo, Inge Dekker, Marleen Veldhuis, Hinkelien Schreuder, Manon Van Rooijen, Femke Heemskerk",0:03:34,1
+Beijing,2008,4x100,Freestyle,1,Women,USA,"Dara Torres, Natalie Coughlin, Julia Smit, Emily Silver, Kara Lynn Joyce, Lacey Nymeyer",0:03:34,2
+Beijing,2008,4x100,Freestyle,1,Women,AUS,"Cate Campbell, Libby Trickett, Shayne Reese, Alice Mills, Melanie Schlanger",0:03:35,3
+Beijing,2008,4x100,Freestyle,1,Women,CHN,"Yi Tang, Yanwei Xu, Jiaying Pang, Yingwen Zhu",0:03:36,4
+Beijing,2008,4x100,Freestyle,1,Women,GER,"Antje Buschschulte, Meike Freitag, Daniela Gotz, Britta Steffen",0:03:37,4
+Beijing,2008,4x100,Freestyle,1,Women,FRA,"Celine Couderc, Hanna Shcherba-Lorgeril, Alena Popchanka, Malia Metella, Ophelie-Cyrielle Etienne",0:03:38,4
+Beijing,2008,4x100,Freestyle,1,Women,GBR,"Jessica Sylvester, Melanie Marshall, Caitlin Mcclatchey, Francesca Halsall, Julia Beckett",0:03:38,4
+Beijing,2008,4x100,Medley,1,Women,AUS,"Emily Seebohm, Libby Trickett, Shayne Reese, Tarnee White, Leisel Jones, Jessicah Schipper, Felicity Galvez",0:03:53,2
+Beijing,2008,4x100,Medley,1,Women,USA,"Natalie Coughlin, Elaine Breeden, Christine Magnuson, Dara Torres, Kara Lynn Joyce, Margaret Hoelzer, Rebecca Soni, Megan Quann",0:03:53,3
+Beijing,2008,4x100,Medley,1,Women,CHN,"Tianlongzi Xu, Jing Zhao, Yafei Zhou, Jiaying Pang, Ye Sun",0:03:56,4
+Beijing,2008,4x100,Medley,1,Women,GBR,"Kate Haywood, Francesca Halsall, Gemma Spofforth, Jemma Lowe",0:03:58,4
+Beijing,2008,4x100,Medley,1,Women,RUS,"Kseniya Moskvina, Anastasiya Tulapina, Yuliya Efimova, Anastasia Zueva, Natalia Sutyagina",0:03:58,4
+Beijing,2008,4x100,Medley,1,Women,JPN,"Asami Kitagawa, Yuka Kato, Reiko Nakamura, Hanae Ito, Haruka Ueda",0:04:00,4
+Beijing,2008,4x100,Medley,1,Women,CAN,"Audrey Lacroix, Annamay Pierse, Erica Morningstar, Julia Wilkinson",0:04:01,4
+Beijing,2008,4x100,Medley,1,Women,GER,"Antje Buschschulte, Daniela Samulski, Britta Steffen, Sarah Poewe",,5
+Beijing,2008,4x200,Freestyle,1,Women,AUS,"Stephanie Rice, Lara Davenport, Felicity Galvez, Kylie Palmer, Melanie Schlanger, Linda Mackenzie, Bronte Barratt, Angie Bainbridge",0:07:44,1
+Beijing,2008,4x200,Freestyle,1,Women,CHN,"Jiaying Pang, Miao Tan, Qianwei Zhu, Jingzhi Tang, Yu-Ting Yang",0:07:46,2
+Beijing,2008,4x200,Freestyle,1,Women,USA,"Caroline Burckle, Katie Hoff, Christine Marshall, Allison Schmitt, Julia Smit, Natalie Coughlin, Kimberly Vandenberg",0:07:46,3
+Beijing,2008,4x200,Freestyle,1,Women,ITA,"Alessia Filippi, Alice Carpanese, Federica Pellegrini, Flavia Zoccari, Renata Fabiola Spagnolo",0:07:50,4
+Beijing,2008,4x200,Freestyle,1,Women,FRA,"Celine Couderc, Alena Popchanka, Ophelie-Cyrielle Etienne, Camille Muffat, Coralie Balmy, Aurore Mongel",0:07:51,4
+Beijing,2008,4x200,Freestyle,1,Women,HUN,"Eszter Dara, Zsuzsanna Jakabos, Evelin Verraszto, Agnes Mutina",0:07:56,4
+Beijing,2008,4x200,Freestyle,1,Women,JPN,"Maki Mita, Emi Takanabe, Haruka Ueda, Misaki Yamaguchi",0:07:58,4
+Beijing,2008,4x200,Freestyle,1,Women,SWE,"Gabriella Fagundez, Ida Marko-Varga, Petra Granlund, Josefin Lillhage",0:08:00,4
+Beijing,2008,50m,Freestyle,0,Women,GER,Britta Steffen,24.06,1
+Beijing,2008,50m,Freestyle,0,Women,USA,Dara Torres,24.07,2
+Beijing,2008,50m,Freestyle,0,Women,AUS,Cate Campbell,24.17,3
+Beijing,2008,50m,Freestyle,0,Women,AUS,Libby Trickett,24.25,4
+Beijing,2008,50m,Freestyle,0,Women,NED,Marleen Veldhuis,24.26,4
+Beijing,2008,50m,Freestyle,0,Women,USA,Kara Lynn Joyce,24.63,4
+Beijing,2008,50m,Freestyle,0,Women,NED,Hinkelien Schreuder,24.65,4
+Beijing,2008,50m,Freestyle,0,Women,BLR,Aliaksandra Herasimenia,24.77,4
+Beijing,2008,800m,Freestyle,0,Women,GBR,Rebecca Adlington,0:08:14,1
+Beijing,2008,800m,Freestyle,0,Women,ITA,Alessia Filippi,0:08:20,2
+Beijing,2008,800m,Freestyle,0,Women,DEN,Lotte Friis,0:08:23,3
+Beijing,2008,800m,Freestyle,0,Women,ROU,Camelia Alina Potec,0:08:23,4
+Beijing,2008,800m,Freestyle,0,Women,CHN,Xuanxu Li,0:08:26,4
+Beijing,2008,800m,Freestyle,0,Women,AUS,Kylie Palmer,0:08:26,4
+Beijing,2008,800m,Freestyle,0,Women,RUS,Elena Sokolova,0:08:30,4
+Beijing,2008,800m,Freestyle,0,Women,GBR,Cassandra Patten,0:08:32,4
+Athens,2004,100m,Backstroke,0,Women,USA,Natalie Coughlin,0:01:00,1
+Athens,2004,100m,Backstroke,0,Women,ZIM,Kirsty Leigh Coventry,0:01:01,2
+Athens,2004,100m,Backstroke,0,Women,FRA,Laure Manaudou,0:01:01,3
+Athens,2004,100m,Backstroke,0,Women,JPN,Reiko Nakamura,0:01:01,4
+Athens,2004,100m,Backstroke,0,Women,ESP,Nina Alexandrovna Zhivanevskaya,0:01:01,4
+Athens,2004,100m,Backstroke,0,Women,GER,Antje Buschschulte,0:01:01,4
+Athens,2004,100m,Backstroke,0,Women,DEN,Louise Ornstedt,0:01:02,4
+Athens,2004,100m,Backstroke,0,Women,USA,Haley Cope,0:01:02,4
+Athens,2004,100m,Breaststroke,0,Women,CHN,Xuejuan Luo,0:01:07,2
+Athens,2004,100m,Breaststroke,0,Women,AUS,Brooke Hanson,0:01:07,3
+Athens,2004,100m,Breaststroke,0,Women,AUS,Leisel Jones,0:01:07,4
+Athens,2004,100m,Breaststroke,0,Women,USA,Amanda Beard,0:01:07,4
+Athens,2004,100m,Breaststroke,0,Women,GER,Sarah Poewe,0:01:08,4
+Athens,2004,100m,Breaststroke,0,Women,USA,Tara Kirk,0:01:08,4
+Athens,2004,100m,Breaststroke,0,Women,UKR,Svitlana Bondarenko,0:01:08,4
+Athens,2004,100m,Breaststroke,0,Women,CHN,Hui Qi,,5
+Athens,2004,100m,Butterfly,0,Women,AUS,Petria Thomas,57.72,1
+Athens,2004,100m,Butterfly,0,Women,POL,Otylia Jedrzejczak,57.84,2
+Athens,2004,100m,Butterfly,0,Women,NED,Inge De Bruijn,57.99,3
+Athens,2004,100m,Butterfly,0,Women,AUS,Jessicah Schipper,58.22,4
+Athens,2004,100m,Butterfly,0,Women,USA,Jenny Thompson,58.72,4
+Athens,2004,100m,Butterfly,0,Women,SVK,Martina Moravcova,58.96,4
+Athens,2004,100m,Butterfly,0,Women,BLR,Alena Popchanka,59.06,4
+Athens,2004,100m,Butterfly,0,Women,JPN,Junko Onishi,59.83,4
+Athens,2004,100m,Freestyle,0,Women,AUS,Jodie Henry,53.84,1
+Athens,2004,100m,Freestyle,0,Women,NED,Inge De Bruijn,54.16,2
+Athens,2004,100m,Freestyle,0,Women,USA,Natalie Coughlin,54.4,3
+Athens,2004,100m,Freestyle,0,Women,FRA,Malia Metella,54.5,4
+Athens,2004,100m,Freestyle,0,Women,USA,Kara Lynn Joyce,54.54,4
+Athens,2004,100m,Freestyle,0,Women,GRE,Nery Mantey Niangkouara,54.81,4
+Athens,2004,100m,Freestyle,0,Women,SVK,Martina Moravcova,55.12,4
+Athens,2004,100m,Freestyle,0,Women,BLR,Alena Popchanka,55.24,4
+Athens,2004,200m,Backstroke,0,Women,ZIM,Kirsty Leigh Coventry,0:02:09,1
+Athens,2004,200m,Backstroke,0,Women,RUS,Stanislava Komarova,0:02:10,2
+Athens,2004,200m,Backstroke,0,Women,JPN,Reiko Nakamura,0:02:10,3
+Athens,2004,200m,Backstroke,0,Women,GER,Antje Buschschulte,0:02:10,3
+Athens,2004,200m,Backstroke,0,Women,USA,Margaret Hoelzer,0:02:11,4
+Athens,2004,200m,Backstroke,0,Women,DEN,Louise Ornstedt,0:02:11,4
+Athens,2004,200m,Backstroke,0,Women,GBR,Katy Sexton,0:02:12,4
+Athens,2004,200m,Backstroke,0,Women,JPN,Aya Terakawa,0:02:13,4
+Athens,2004,200m,Breaststroke,0,Women,USA,Amanda Beard,0:02:23,1
+Athens,2004,200m,Breaststroke,0,Women,AUS,Leisel Jones,0:02:24,2
+Athens,2004,200m,Breaststroke,0,Women,GER,Anne Poleska,0:02:26,3
+Athens,2004,200m,Breaststroke,0,Women,JPN,Masami Tanaka,0:02:26,4
+Athens,2004,200m,Breaststroke,0,Women,HUN,Agnes Kovacs,0:02:26,4
+Athens,2004,200m,Breaststroke,0,Women,CHN,Hui Qi,0:02:26,4
+Athens,2004,200m,Breaststroke,0,Women,AUT,Mirna Jukic,0:02:26,4
+Athens,2004,200m,Breaststroke,0,Women,AUS,Brooke Hanson,0:02:26,4
+Athens,2004,200m,Butterfly,0,Women,POL,Otylia Jedrzejczak,0:02:06,1
+Athens,2004,200m,Butterfly,0,Women,AUS,Petria Thomas,0:02:06,2
+Athens,2004,200m,Butterfly,0,Women,JPN,Yuko Nakanishi,0:02:08,3
+Athens,2004,200m,Butterfly,0,Women,USA,Kaitlin Sandeno,0:02:08,4
+Athens,2004,200m,Butterfly,0,Women,AUS,Felicity Galvez,0:02:09,4
+Athens,2004,200m,Butterfly,0,Women,DEN,Mette Jacobsen,0:02:10,4
+Athens,2004,200m,Butterfly,0,Women,ITA,Paola Cavallino,0:02:10,4
+Athens,2004,200m,Freestyle,0,Women,ROU,Camelia Alina Potec,0:01:58,1
+Athens,2004,200m,Freestyle,0,Women,ITA,Federica Pellegrini,0:01:58,2
+Athens,2004,200m,Freestyle,0,Women,FRA,Solenne Figues,0:01:58,3
+Athens,2004,200m,Freestyle,0,Women,POL,Paulina Barzycka,0:01:59,4
+Athens,2004,200m,Freestyle,0,Women,GER,Franziska Van Almsick,0:01:59,4
+Athens,2004,200m,Freestyle,0,Women,USA,Dana Vollmer,0:01:59,4
+Athens,2004,200m,Freestyle,0,Women,CHN,Jiaying Pang,0:01:59,4
+Athens,2004,200m,Freestyle,0,Women,SWE,Josefin Lillhage,0:01:59,4
+Athens,2004,200m,Individual medley,0,Women,UKR,Yana Klochkova,0:02:11,1
+Athens,2004,200m,Individual medley,0,Women,USA,Amanda Beard,0:02:12,2
+Athens,2004,200m,Individual medley,0,Women,ZIM,Kirsty Leigh Coventry,0:02:13,3
+Athens,2004,200m,Individual medley,0,Women,HUN,Agnes Kovacs,0:02:14,4
+Athens,2004,200m,Individual medley,0,Women,GER,Teresa Rohmann,0:02:14,4
+Athens,2004,200m,Individual medley,0,Women,AUS,Lara Carroll,0:02:14,4
+Athens,2004,200m,Individual medley,0,Women,USA,Katie Hoff,0:02:14,4
+Athens,2004,200m,Individual medley,0,Women,ROU,Beatrice Caslaru,0:02:15,4
+Athens,2004,400m,Freestyle,0,Women,FRA,Laure Manaudou,0:04:05,1
+Athens,2004,400m,Freestyle,0,Women,POL,Otylia Jedrzejczak,0:04:06,2
+Athens,2004,400m,Freestyle,0,Women,USA,Kaitlin Sandeno,0:04:06,3
+Athens,2004,400m,Freestyle,0,Women,ROU,Camelia Alina Potec,0:04:06,4
+Athens,2004,400m,Freestyle,0,Women,JPN,Ai Shibata,0:04:08,4
+Athens,2004,400m,Freestyle,0,Women,JPN,Sachiko Yamada,0:04:11,4
+Athens,2004,400m,Freestyle,0,Women,AUS,Linda Mackenzie,0:04:11,4
+Athens,2004,400m,Freestyle,0,Women,GBR,Rebecca Cooke,0:04:11,4
+Athens,2004,400m,Individual medley,0,Women,UKR,Yana Klochkova,0:04:35,1
+Athens,2004,400m,Individual medley,0,Women,USA,Kaitlin Sandeno,0:04:35,2
+Athens,2004,400m,Individual medley,0,Women,ARG,Georgina Bardach,0:04:38,3
+Athens,2004,400m,Individual medley,0,Women,HUN,Eva Risztov,0:04:39,4
+Athens,2004,400m,Individual medley,0,Women,BRA,Joanna Maranhao,0:04:40,4
+Athens,2004,400m,Individual medley,0,Women,GER,Nicole Hetzer,0:04:40,4
+Athens,2004,400m,Individual medley,0,Women,KOR,Yoosun Nam,0:04:50,4
+Athens,2004,400m,Individual medley,0,Women,GRE,Vasiliki Angelopoulou,0:04:51,4
+Athens,2004,4x100,Freestyle,1,Women,AUS,"Alice Mills, Sarah Ryan, Petria Thomas, Jodie Henry, Libby Trickett",0:03:36,1
+Athens,2004,4x100,Freestyle,1,Women,USA,"Jenny Thompson, Maritza Correia, Lindsay Benko, Colleen Lanne, Natalie Coughlin, Amanda Weir, Kara Lynn Joyce",0:03:36,2
+Athens,2004,4x100,Freestyle,1,Women,NLD,"Chantal Groot, Inge De Bruijn, Marleen Veldhuis, Inge Dekker, Annabel Kosten",0:03:38,3
+Athens,2004,4x100,Freestyle,1,Women,GER,"Franziska Van Almsick, Petra Dallmann, Daniela Gotz, Antje Buschschulte, Britta Steffen",0:03:38,4
+Athens,2004,4x100,Freestyle,1,Women,FRA,"Malia Metella, Solenne Figues, Aurore Mongel, Celine Couderc",0:03:40,4
+Athens,2004,4x100,Freestyle,1,Women,GBR,"Karen Pickering, Kathryn Evans, Lisa Chapman, Alison Sheppard, Melanie Marshall",0:03:41,4
+Athens,2004,4x100,Freestyle,1,Women,SWE,"Cathrin Carlzon, Josefin Lillhage, Johanna Sjoberg, Therese Alshammar, Anna-Karin Kammerling",0:03:41,4
+Athens,2004,4x100,Freestyle,1,Women,CHN,"Yingwen Zhu, Yu-Ting Yang, Yanwei Xu, Jiaru Cheng",0:03:43,4
+Athens,2004,4x100,Medley,1,Women,AUS,"Leisel Jones, Jodie Henry, Giaan Rooney, Alice Mills, Petria Thomas, Jessicah Schipper, Brooke Hanson",0:03:57,2
+Athens,2004,4x100,Medley,1,Women,USA,"Tara Kirk, Haley Cope, Jenny Thompson, Amanda Beard, Amanda Weir, Rachel Komisarz, Natalie Coughlin, Kara Lynn Joyce",0:03:59,3
+Athens,2004,4x100,Medley,1,Women,GER,"Sarah Poewe, Antje Buschschulte, Franziska Van Almsick, Daniela Gotz",0:04:01,4
+Athens,2004,4x100,Medley,1,Women,CHN,"Yingwen Zhu, Yafei Zhou, Hui Qi, Xiujun Chen, Shu Zhan, Xuejuan Luo",0:04:03,4
+Athens,2004,4x100,Medley,1,Women,JPN,"Reiko Nakamura, Noriko Inada, Tomoko Nagai, Masami Tanaka, Junko Onishi",0:04:05,4
+Athens,2004,4x100,Medley,1,Women,NLD,"Marleen Veldhuis, Madelon Baans, Inge De Bruijn, Stefanie Luiken, Chantal Groot",0:04:07,4
+Athens,2004,4x100,Medley,1,Women,ESP,"Nina Alexandrovna Zhivanevskaya, Tatiana Rouba, Maria Pelaez, Sara Perez",0:04:08,4
+Athens,2004,4x100,Medley,1,Women,GBR,"Kathryn Evans, Kirsty Balfour, Georgina Lee, Sarah Price, Melanie Marshall, Katy Sexton",,5
+Athens,2004,4x200,Freestyle,1,Women,USA,"Lindsay Benko, Dana Vollmer, Rhi Jeffrey, Natalie Coughlin, Carly Piper, Kaitlin Sandeno, Rachel Komisarz",0:07:53,1
+Athens,2004,4x200,Freestyle,1,Women,CHN,"Yanwei Xu, Yingwen Zhu, Jiaying Pang, Yu-Ting Yang",0:07:56,2
+Athens,2004,4x200,Freestyle,1,Women,GER,"Petra Dallmann, Antje Buschschulte, Hannah Stockbauer, Sara Harstick, Franziska Van Almsick",0:07:57,3
+Athens,2004,4x200,Freestyle,1,Women,AUS,"Petria Thomas, Linda Mackenzie, Elka Graham, Giaan Rooney, Shayne Reese, Alice Mills",0:07:57,4
+Athens,2004,4x200,Freestyle,1,Women,GBR,"Melanie Marshall, Joanne Jackson, Karen Pickering, Georgina Lee, Caitlin Mcclatchey",0:07:59,4
+Athens,2004,4x200,Freestyle,1,Women,ESP,"Tatiana Rouba, Arantxa Ramos, Melissa Caballero, Erika Villaecija",0:08:02,4
+Athens,2004,4x200,Freestyle,1,Women,BRA,"Paula Ribeiro, Monique Ferreira, Joanna Maranhao, Mariana Brochado",0:08:05,4
+Athens,2004,4x200,Freestyle,1,Women,SWE,"Josefin Lillhage, Johanna Sjoberg, Ida Marko-Varga, Malin Svahnstrom, Lotta Wanberg",0:08:08,4
+Athens,2004,50m,Freestyle,0,Women,NED,Inge De Bruijn,24.58,1
+Athens,2004,50m,Freestyle,0,Women,FRA,Malia Metella,24.89,2
+Athens,2004,50m,Freestyle,0,Women,AUS,Libby Trickett,24.91,3
+Athens,2004,50m,Freestyle,0,Women,SWE,Therese Alshammar,24.93,4
+Athens,2004,50m,Freestyle,0,Women,USA,Kara Lynn Joyce,25,4
+Athens,2004,50m,Freestyle,0,Women,AUS,Michelle Engelsman,25.06,4
+Athens,2004,50m,Freestyle,0,Women,USA,Jenny Thompson,25.11,4
+Athens,2004,50m,Freestyle,0,Women,BRA,Flavia Cazziolato,25.2,4
+Athens,2004,800m,Freestyle,0,Women,JPN,Ai Shibata,0:08:25,1
+Athens,2004,800m,Freestyle,0,Women,FRA,Laure Manaudou,0:08:25,2
+Athens,2004,800m,Freestyle,0,Women,USA,Diana Munz,0:08:27,3
+Athens,2004,800m,Freestyle,0,Women,USA,Kalyn Keller,0:08:27,4
+Athens,2004,800m,Freestyle,0,Women,ESP,Erika Villaecija,0:08:29,4
+Athens,2004,800m,Freestyle,0,Women,GBR,Rebecca Cooke,0:08:29,4
+Athens,2004,800m,Freestyle,0,Women,GER,Jana Henke,0:08:34,4
+Sydney,2000,100m,Backstroke,0,Women,ROU,Diana Mocanu,0:01:00,1
+Sydney,2000,100m,Backstroke,0,Women,JPN,Mai Nakamura,0:01:01,2
+Sydney,2000,100m,Backstroke,0,Women,ESP,Nina Alexandrovna Zhivanevskaya,0:01:01,3
+Sydney,2000,100m,Backstroke,0,Women,FRA,Roxana Maracineanu,0:01:01,4
+Sydney,2000,100m,Backstroke,0,Women,JPN,Noriko Inada,0:01:01,4
+Sydney,2000,100m,Backstroke,0,Women,USA,B J Bedford,0:01:01,4
+Sydney,2000,100m,Backstroke,0,Women,AUS,Dyana Calub,0:01:02,4
+Sydney,2000,100m,Backstroke,0,Women,DEN,Louise Ornstedt,0:01:02,4
+Sydney,2000,100m,Breaststroke,0,Women,USA,Megan Quann,0:01:07,1
+Sydney,2000,100m,Breaststroke,0,Women,AUS,Leisel Jones,0:01:07,2
+Sydney,2000,100m,Breaststroke,0,Women,RSA,Penelope Heyns,0:01:08,3
+Sydney,2000,100m,Breaststroke,0,Women,RSA,Sarah Poewe,0:01:08,4
+Sydney,2000,100m,Breaststroke,0,Women,HUN,Agnes Kovacs,0:01:08,4
+Sydney,2000,100m,Breaststroke,0,Women,JPN,Masami Tanaka,0:01:08,4
+Sydney,2000,100m,Breaststroke,0,Women,AUS,Tarnee White,0:01:09,4
+Sydney,2000,100m,Breaststroke,0,Women,GER,Sylvia Gerasch,0:01:10,4
+Sydney,2000,100m,Butterfly,0,Women,NED,Inge De Bruijn,56.61,1
+Sydney,2000,100m,Butterfly,0,Women,SVK,Martina Moravcova,57.97,2
+Sydney,2000,100m,Butterfly,0,Women,USA,Dara Torres,58.2,3
+Sydney,2000,100m,Butterfly,0,Women,AUS,Petria Thomas,58.49,4
+Sydney,2000,100m,Butterfly,0,Women,USA,Jenny Thompson,58.73,4
+Sydney,2000,100m,Butterfly,0,Women,JPN,Junko Onishi,59.13,4
+Sydney,2000,100m,Butterfly,0,Women,AUS,Susan O'Neill,59.27,4
+Sydney,2000,100m,Freestyle,0,Women,NED,Inge De Bruijn,53.83,1
+Sydney,2000,100m,Freestyle,0,Women,SWE,Therese Alshammar,54.33,2
+Sydney,2000,100m,Freestyle,0,Women,USA,Jenny Thompson,54.43,3
+Sydney,2000,100m,Freestyle,0,Women,USA,Dara Torres,54.43,3
+Sydney,2000,100m,Freestyle,0,Women,SVK,Martina Moravcova,54.72,4
+Sydney,2000,100m,Freestyle,0,Women,RSA,Helene Muller,55.19,4
+Sydney,2000,100m,Freestyle,0,Women,JPN,Sumika Minamoto,55.53,4
+Sydney,2000,100m,Freestyle,0,Women,NED,Wilma Van Rijn,55.58,4
+Sydney,2000,200m,Backstroke,0,Women,ROU,Diana Mocanu,0:02:08,1
+Sydney,2000,200m,Backstroke,0,Women,FRA,Roxana Maracineanu,0:02:10,2
+Sydney,2000,200m,Backstroke,0,Women,JPN,Miki Nakao,0:02:11,3
+Sydney,2000,200m,Backstroke,0,Women,JPN,Tomoko Hagiwara,0:02:11,4
+Sydney,2000,200m,Backstroke,0,Women,USA,Amanda Adkins,0:02:12,4
+Sydney,2000,200m,Backstroke,0,Women,ESP,Nina Alexandrovna Zhivanevskaya,0:02:13,4
+Sydney,2000,200m,Backstroke,0,Women,GER,Antje Buschschulte,0:02:13,4
+Sydney,2000,200m,Backstroke,0,Women,CAN,Kelly Stefanyshyn,0:02:15,4
+Sydney,2000,200m,Breaststroke,0,Women,HUN,Agnes Kovacs,0:02:24,1
+Sydney,2000,200m,Breaststroke,0,Women,USA,Kristy Kowal,0:02:25,2
+Sydney,2000,200m,Breaststroke,0,Women,USA,Amanda Beard,0:02:25,3
+Sydney,2000,200m,Breaststroke,0,Women,CHN,Hui Qi,0:02:25,4
+Sydney,2000,200m,Breaststroke,0,Women,RUS,Olga Bakaldina,0:02:25,4
+Sydney,2000,200m,Breaststroke,0,Women,RSA,Sarah Poewe,0:02:26,4
+Sydney,2000,200m,Breaststroke,0,Women,JPN,Masami Tanaka,0:02:27,4
+Sydney,2000,200m,Breaststroke,0,Women,CHN,Xuejuan Luo,0:02:27,4
+Sydney,2000,200m,Butterfly,0,Women,USA,Misty Hyman,0:02:06,1
+Sydney,2000,200m,Butterfly,0,Women,AUS,Susan O'Neill,0:02:07,2
+Sydney,2000,200m,Butterfly,0,Women,AUS,Petria Thomas,0:02:07,3
+Sydney,2000,200m,Butterfly,0,Women,DEN,Mette Jacobsen,0:02:08,4
+Sydney,2000,200m,Butterfly,0,Women,POL,Otylia Jedrzejczak,0:02:08,4
+Sydney,2000,200m,Butterfly,0,Women,USA,Kaitlin Sandeno,0:02:09,4
+Sydney,2000,200m,Butterfly,0,Women,JPN,Yuko Nakanishi,0:02:10,4
+Sydney,2000,200m,Butterfly,0,Women,JPN,Maki Mita,0:02:11,4
+Sydney,2000,200m,Freestyle,0,Women,AUS,Susan O'Neill,0:01:58,1
+Sydney,2000,200m,Freestyle,0,Women,SVK,Martina Moravcova,0:01:58,2
+Sydney,2000,200m,Freestyle,0,Women,CRC,Claudia Poll Ahrens,0:01:59,3
+Sydney,2000,200m,Freestyle,0,Women,GER,Kerstin Kielgass,0:01:59,4
+Sydney,2000,200m,Freestyle,0,Women,RUS,Nadezhda Chemezova,0:01:59,4
+Sydney,2000,200m,Freestyle,0,Women,BLR,Natalia Baranovskaya-Khatziloizou,0:01:59,4
+Sydney,2000,200m,Freestyle,0,Women,ROU,Camelia Alina Potec,0:01:59,4
+Sydney,2000,200m,Freestyle,0,Women,CHN,Luna Wang,0:02:00,4
+Sydney,2000,200m,Individual medley,0,Women,UKR,Yana Klochkova,0:02:11,1
+Sydney,2000,200m,Individual medley,0,Women,ROU,Beatrice Caslaru,0:02:13,2
+Sydney,2000,200m,Individual medley,0,Women,USA,Cristina Teuscher,0:02:13,3
+Sydney,2000,200m,Individual medley,0,Women,CAN,Marianne Luise Limpert,0:02:13,4
+Sydney,2000,200m,Individual medley,0,Women,CAN,Joanne Susan Malar,0:02:14,4
+Sydney,2000,200m,Individual medley,0,Women,RUS,Oxana Verevka,0:02:14,4
+Sydney,2000,200m,Individual medley,0,Women,USA,Gabrielle Rose,0:02:15,4
+Sydney,2000,200m,Individual medley,0,Women,JPN,Tomoko Hagiwara,0:02:16,4
+Sydney,2000,400m,Freestyle,0,Women,USA,Brooke Bennett,0:04:06,1
+Sydney,2000,400m,Freestyle,0,Women,USA,Diana Munz,0:04:07,2
+Sydney,2000,400m,Freestyle,0,Women,CRC,Claudia Poll Ahrens,0:04:08,3
+Sydney,2000,400m,Freestyle,0,Women,JAM,Janelle Atkinson,0:04:09,4
+Sydney,2000,400m,Freestyle,0,Women,RUS,Nadezhda Chemezova,0:04:10,4
+Sydney,2000,400m,Freestyle,0,Women,GER,Hannah Stockbauer,0:04:10,4
+Sydney,2000,400m,Freestyle,0,Women,NED,Carla Louise Geurts,0:04:12,4
+Sydney,2000,400m,Freestyle,0,Women,CHN,Hua Chen,0:04:13,4
+Sydney,2000,400m,Individual medley,0,Women,UKR,Yana Klochkova,0:04:34,1
+Sydney,2000,400m,Individual medley,0,Women,JPN,Yasuko Tajima,0:04:36,2
+Sydney,2000,400m,Individual medley,0,Women,ROU,Beatrice Caslaru,0:04:37,3
+Sydney,2000,400m,Individual medley,0,Women,USA,Kaitlin Sandeno,0:04:41,4
+Sydney,2000,400m,Individual medley,0,Women,GER,Nicole Hetzer,0:04:44,4
+Sydney,2000,400m,Individual medley,0,Women,USA,Maddy Crippen,0:04:45,4
+Sydney,2000,400m,Individual medley,0,Women,CAN,Joanne Susan Malar,0:04:45,4
+Sydney,2000,400m,Individual medley,0,Women,AUS,Jennifer Reilly,0:04:46,4
+Sydney,2000,4x100,Freestyle,1,Women,USA,"Courtney Shealy, Dara Torres, Amy Van Dyken, Jenny Thompson, Ashley T Tappin, Erin Ashley Phenix",0:03:37,1
+Sydney,2000,4x100,Freestyle,1,Women,NLD,"Chantal Groot, Inge De Bruijn, Wilma Van Rijn, Manon Van Rooijen, Thamar Henneken",0:03:40,2
+Sydney,2000,4x100,Freestyle,1,Women,SWE,"Therese Alshammar, Anna-Karin Kammerling, Josefin Lillhage, Louise Johncke, Johanna Sjoberg, Malin Svahnstrom",0:03:40,3
+Sydney,2000,4x100,Freestyle,1,Women,GER,"Antje Buschschulte, Katrin Meissner, Britta Steffen, Franziska Van Almsick, Kerstin Kielgass, Sandra Voelker, Daniela Samulski",0:03:40,4
+Sydney,2000,4x100,Freestyle,1,Women,GBR,"Rosalind Brett, Susan Rolph, Alison Sheppard, Karen Pickering",0:03:41,4
+Sydney,2000,4x100,Freestyle,1,Women,AUS,"Elka Graham, Susan O'Neill, Giaan Rooney, Sarah Ryan, Melanie Dodd",0:03:41,4
+Sydney,2000,4x100,Freestyle,1,Women,CAN,"Shannon Shakespeare, Marianne Luise Limpert, Laura Nicholls, Jessica Deglau",0:03:43,4
+Sydney,2000,4x100,Freestyle,1,Women,ITA,"Cecilia Vianini, Cristina Chiuso, Luisa Striani, Sara Parise",0:03:44,4
+Sydney,2000,4x100,Medley,1,Women,USA,"Megan Quann, Courtney Shealy, Ashley T Tappin, Jenny Thompson, Dara Torres, Amy Van Dyken, Staciana Stitts, B J Bedford",0:03:58,1
+Sydney,2000,4x100,Medley,1,Women,AUS,"Dyana Calub, Susan O'Neill, Petria Thomas, Leisel Jones, Tarnee White, Sarah Ryan, Giaan Rooney",0:04:02,2
+Sydney,2000,4x100,Medley,1,Women,JPN,"Mai Nakamura, Sumika Minamoto, Masami Tanaka, Junko Onishi",0:04:04,3
+Sydney,2000,4x100,Medley,1,Women,GER,"Franziska Van Almsick, Antje Buschschulte, Katrin Meissner, Sylvia Gerasch",0:04:04,4
+Sydney,2000,4x100,Medley,1,Women,ZAF,"Sarah Poewe, Helene Muller, Charlene Wittstock, Amanda Loots",0:04:05,4
+Sydney,2000,4x100,Medley,1,Women,CAN,"Laura Nicholls, Jen Button, Marianne Luise Limpert, Kelly Stefanyshyn, Christin Petelski, Michelle Lischinsky",0:04:08,4
+Sydney,2000,4x100,Medley,1,Women,GBR,"Karen Pickering, Katy Sexton, Susan Rolph, Heidi Earp",0:04:08,4
+Sydney,2000,4x100,Medley,1,Women,CHN,"Shu Zhan, Limin Liu, Xue Han, Hui Qi",0:04:08,4
+Sydney,2000,4x200,Freestyle,1,Women,USA,"Samantha Arsenault, Julia Stowers, Jenny Thompson, Kim Black, Diana Munz, Lindsay Benko",0:07:58,1
+Sydney,2000,4x200,Freestyle,1,Women,AUS,"Elka Graham, Giaan Rooney, Susan O'Neill, Petria Thomas, Jacinta Van Lint, Kirsten Thomson",0:07:59,2
+Sydney,2000,4x200,Freestyle,1,Women,GER,"Sara Harstick, Kerstin Kielgass, Meike Freitag, Britta Steffen, Antje Buschschulte, Franziska Van Almsick",0:07:59,3
+Sydney,2000,4x200,Freestyle,1,Women,ROU,"Camelia Alina Potec, Simona Paduraru, Florina Herea, Ioana Diaconescu, Beatrice Caslaru",0:08:02,4
+Sydney,2000,4x200,Freestyle,1,Women,CAN,"Marianne Luise Limpert, Shannon Shakespeare, Joanne Susan Malar, Jessica Deglau, Jen Button",0:08:03,4
+Sydney,2000,4x200,Freestyle,1,Women,GBR,"Karen Pickering, Karen Legg, Claire Huddart, Janine Belton",0:08:04,4
+Sydney,2000,4x200,Freestyle,1,Women,ITA,"Sara Goffi, Cecilia Vianini, Luisa Striani, Sara Parise",0:08:05,4
+Sydney,2000,4x200,Freestyle,1,Women,FRA,"Solenne Figues, Katarin Quelennec, Leatitia Choux",0:08:06,4
+Sydney,2000,50m,Freestyle,0,Women,NED,Inge De Bruijn,24.32,1
+Sydney,2000,50m,Freestyle,0,Women,SWE,Therese Alshammar,24.51,2
+Sydney,2000,50m,Freestyle,0,Women,USA,Dara Torres,24.63,3
+Sydney,2000,50m,Freestyle,0,Women,USA,Amy Van Dyken,25.04,4
+Sydney,2000,50m,Freestyle,0,Women,SVK,Martina Moravcova,25.24,4
+Sydney,2000,50m,Freestyle,0,Women,GER,Sandra Voelker,25.27,4
+Sydney,2000,50m,Freestyle,0,Women,GBR,Alison Sheppard,25.45,4
+Sydney,2000,50m,Freestyle,0,Women,JPN,Sumika Minamoto,25.65,4
+Sydney,2000,800m,Freestyle,0,Women,USA,Brooke Bennett,0:08:20,1
+Sydney,2000,800m,Freestyle,0,Women,UKR,Yana Klochkova,0:08:23,2
+Sydney,2000,800m,Freestyle,0,Women,USA,Kaitlin Sandeno,0:08:24,3
+Sydney,2000,800m,Freestyle,0,Women,SUI,Flavia Rigamonti,0:08:26,4
+Sydney,2000,800m,Freestyle,0,Women,GER,Hannah Stockbauer,0:08:30,4
+Sydney,2000,800m,Freestyle,0,Women,CHN,Hua Chen,0:08:31,4
+Sydney,2000,800m,Freestyle,0,Women,GER,Jana Henke,0:08:32,4
+Sydney,2000,800m,Freestyle,0,Women,JPN,Sachiko Yamada,0:08:37,4
